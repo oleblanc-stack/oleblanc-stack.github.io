@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.example.careflixapp",
+    "sha256_cert_fingerprints": ["D2:BB:2C:CD:21:A6:B7:BF:09:BC:01:E3:03:49:D2:37:F4:32:85:84:04:8B:D6:CF:BF:CB:CF:34:A7:78:52:B5"]
+  }
+}]
